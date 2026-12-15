@@ -1,10 +1,22 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { CANONICAL_SITE_URL } from '@/lib/constants';
 
 export const metadata: Metadata = {
   title: 'About EducationHom | Our Story, Mission & Team',
   description:
     'Learn about EducationHom — a results-driven digital marketing agency and premium SEO marketplace.',
+  keywords: [
+    'about EducationHom',
+    'digital marketing agency',
+    'SEO marketplace',
+    'organic growth agency',
+    'AI SEO agency',
+  ],
+  publisher: 'EducationHom',
+  alternates: {
+    canonical: `${CANONICAL_SITE_URL}/about`,
+  },
 };
 
 // Fictional team removed per FIND-023B

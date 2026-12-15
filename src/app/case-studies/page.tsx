@@ -2,10 +2,22 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import CTASection from '@/components/home/CTASection';
 import { ShoppingBag, BarChart3, Activity, Cpu, ArrowRight, TrendingUp, Sparkles } from 'lucide-react';
+import { CANONICAL_SITE_URL } from '@/lib/constants';
 
 export const metadata: Metadata = {
   title: 'Client Case Studies & Verified Results | MarketHom Agency',
   description: 'Explore verified commercial results across SaaS, E-Commerce, and enterprise brands. See how our strategic SEO, link building, and paid media drive revenue growth.',
+  keywords: [
+    'SEO case studies',
+    'digital marketing results',
+    'SaaS SEO case study',
+    'ecommerce SEO results',
+    'EducationHom case studies',
+  ],
+  publisher: 'EducationHom',
+  alternates: {
+    canonical: `${CANONICAL_SITE_URL}/case-studies`,
+  },
 };
 
 const caseStudies = [

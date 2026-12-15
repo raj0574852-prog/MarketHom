@@ -16,6 +16,16 @@ export const metadata: Metadata = {
   title: 'EducationHom | Next-Gen Digital Marketing & SEO Agency',
   description:
     'EducationHom delivers compounding organic revenue through technical SEO, AI Search Optimization (AEO/GEO), high-intent PPC, and authoritative link building.',
+  keywords: [
+    'EducationHom',
+    'digital marketing agency',
+    'technical SEO agency',
+    'AI search optimization',
+    'GEO agency',
+    'AEO agency',
+    'link building services',
+    'high-intent PPC',
+  ],
   publisher: 'EducationHom',
   alternates: {
     canonical: CANONICAL_SITE_URL,

@@ -1,9 +1,15 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { CANONICAL_SITE_URL } from '@/lib/constants';
 
 export const metadata: Metadata = {
   title: 'Resources & Legal Policies | EducationHom',
   description: 'Find important information about how we protect your information, operate our services, process refunds, and use cookies.',
+  keywords: ['resources', 'legal policies', 'privacy policy', 'terms of service', 'refund policy', 'cookie policy', 'EducationHom'],
+  publisher: 'EducationHom',
+  alternates: {
+    canonical: `${CANONICAL_SITE_URL}/resources`,
+  },
 };
 
 const resources = [

@@ -1,9 +1,15 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { CANONICAL_SITE_URL } from '@/lib/constants';
 
 export const metadata: Metadata = {
   title: 'Terms of Service | EducationHom',
   description: 'Read the EducationHom Terms of Service. Understand your rights and obligations when using our digital marketing services.',
+  keywords: ['terms of service', 'terms and conditions', 'user agreement', 'service terms', 'EducationHom'],
+  publisher: 'EducationHom',
+  alternates: {
+    canonical: `${CANONICAL_SITE_URL}/resources/terms-of-service`,
+  },
 };
 
 export default function TermsOfServicePage() {

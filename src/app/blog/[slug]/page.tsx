@@ -60,6 +60,7 @@ export async function generateMetadata(
       title: post.metaTitle || `${post.title} | EducationHom`,
       description: post.metaDescription || post.excerpt,
       keywords: keywordsArray && keywordsArray.length > 0 ? keywordsArray : undefined,
+      publisher: 'EducationHom',
       robots,
       alternates: {
         canonical: canonicalUrl,

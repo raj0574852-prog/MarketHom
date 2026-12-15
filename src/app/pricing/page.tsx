@@ -3,10 +3,22 @@ import Link from 'next/link';
 import CTASection from '@/components/home/CTASection';
 import { BorderBeam } from '@/components/ui/BorderBeam';
 import { Check, Sparkles, HelpCircle, ChevronDown, ArrowRight } from 'lucide-react';
+import { CANONICAL_SITE_URL } from '@/lib/constants';
 
 export const metadata: Metadata = {
   title: 'Investment Packages & Pricing | MarketHom Agency',
   description: 'Transparent, results-driven pricing for organic search dominance, editorial links, and custom digital marketing solutions.',
+  keywords: [
+    'SEO agency pricing',
+    'digital marketing packages',
+    'editorial backlinks pricing',
+    'AI SEO pricing',
+    'EducationHom pricing',
+  ],
+  publisher: 'EducationHom',
+  alternates: {
+    canonical: `${CANONICAL_SITE_URL}/pricing`,
+  },
 };
 
 const tiers = [

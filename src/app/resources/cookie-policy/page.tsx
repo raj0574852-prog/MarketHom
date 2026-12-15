@@ -1,9 +1,15 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { CANONICAL_SITE_URL } from '@/lib/constants';
 
 export const metadata: Metadata = {
   title: 'Cookie Policy | EducationHom',
   description: 'Learn how EducationHom uses cookies and how you can control your cookie preferences on our website.',
+  keywords: ['cookie policy', 'cookies', 'cookie preferences', 'website privacy', 'EducationHom'],
+  publisher: 'EducationHom',
+  alternates: {
+    canonical: `${CANONICAL_SITE_URL}/resources/cookie-policy`,
+  },
 };
 
 export default function CookiePolicyPage() {

@@ -2,6 +2,7 @@ import Link from 'next/link';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import CTASection from '@/components/home/CTASection';
 import { getPublishedPosts } from '@/lib/blog/posts';
+import { CANONICAL_SITE_URL } from '@/lib/constants';
 
 // Force dynamic rendering to completely bypass Next.js caching
 export const dynamic = 'force-dynamic';
@@ -9,6 +10,17 @@ export const dynamic = 'force-dynamic';
 export const metadata = {
   title: 'Blog | EducationHom',
   description: 'Expert advice, strategy guides, and industry news to help you navigate the ever-changing digital landscape.',
+  keywords: [
+    'SEO blog',
+    'digital marketing insights',
+    'AI SEO guides',
+    'link building strategies',
+    'EducationHom blog',
+  ],
+  publisher: 'EducationHom',
+  alternates: {
+    canonical: `${CANONICAL_SITE_URL}/blog`,
+  },
 };
 
 export default async function BlogIndexPage({ searchParams }: { searchParams: Promise<{ category?: string }> }) {

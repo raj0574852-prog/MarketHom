@@ -2,11 +2,16 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import CTASection from '@/components/home/CTASection';
+import { CANONICAL_SITE_URL } from '@/lib/constants';
 
 export const metadata: Metadata = {
   title: 'White-Hat Link Building Services | Build Domain Authority | EducationHom',
   description: 'Earn high-quality, high-authority backlinks with our manual outreach and digital PR services. Safe, effective, and results-driven link building.',
-
+  keywords: ['white-hat link building', 'link building services', 'high-authority backlinks', 'digital PR', 'manual outreach', 'domain authority', 'EducationHom'],
+  publisher: 'EducationHom',
+  alternates: {
+    canonical: `${CANONICAL_SITE_URL}/services/link-building`,
+  },
 };
 
 export default function LinkBuildingPage() {

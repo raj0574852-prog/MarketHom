@@ -2,11 +2,16 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import CTASection from '@/components/home/CTASection';
+import { CANONICAL_SITE_URL } from '@/lib/constants';
 
 export const metadata: Metadata = {
   title: 'Next.js & React Web Development | High-Performance Sites | EducationHom',
   description: 'We build blazing-fast, SEO-optimized websites using Next.js and React. Sites that rank, load in milliseconds, and convert visitors into customers.',
-
+  keywords: ['Next.js web development', 'React development', 'SEO-optimized websites', 'high-performance web design', 'Core Web Vitals', 'EducationHom'],
+  publisher: 'EducationHom',
+  alternates: {
+    canonical: `${CANONICAL_SITE_URL}/services/web-development`,
+  },
 };
 
 export default function WebDevPage() {

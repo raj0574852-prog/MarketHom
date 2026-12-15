@@ -2,11 +2,16 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import CTASection from '@/components/home/CTASection';
+import { CANONICAL_SITE_URL } from '@/lib/constants';
 
 export const metadata: Metadata = {
   title: 'Premium SEO Services | Rank #1 on Google | EducationHom',
   description: 'Drive qualified traffic and dominate search results with our expert SEO services. Technical audits, keyword research, and white-hat link building.',
-
+  keywords: ['SEO services', 'technical SEO', 'keyword research', 'on-page SEO', 'organic traffic', 'search engine optimization', 'EducationHom'],
+  publisher: 'EducationHom',
+  alternates: {
+    canonical: `${CANONICAL_SITE_URL}/services/seo`,
+  },
 };
 
 const seoFeatures = [

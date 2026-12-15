@@ -3,6 +3,7 @@ import Link from 'next/link';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import CTASection from '@/components/home/CTASection';
 import { notFound } from 'next/navigation';
+import { CANONICAL_SITE_URL } from '@/lib/constants';
 
 interface Props {
   params: { slug: string };
@@ -92,6 +93,16 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: `${cs.company} Success Story | EducationHom`,
     description: cs.results,
+    keywords: [
+      `${cs.company} case study`,
+      `${cs.industry} SEO`,
+      'digital marketing case study',
+      'EducationHom results',
+    ],
+    publisher: 'EducationHom',
+    alternates: {
+      canonical: `${CANONICAL_SITE_URL}/case-studies/${slug}`,
+    },
   };
 }
 

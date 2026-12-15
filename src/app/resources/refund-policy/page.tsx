@@ -1,9 +1,15 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { CANONICAL_SITE_URL } from '@/lib/constants';
 
 export const metadata: Metadata = {
   title: 'Refund Policy | EducationHom',
   description: 'Understand the EducationHom refund terms for our digital marketing and SEO services.',
+  keywords: ['refund policy', 'cancellations', 'service guarantees', 'digital marketing refunds', 'EducationHom'],
+  publisher: 'EducationHom',
+  alternates: {
+    canonical: `${CANONICAL_SITE_URL}/resources/refund-policy`,
+  },
 };
 
 export default function RefundPolicyPage() {

@@ -2,10 +2,16 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import CTASection from '@/components/home/CTASection';
+import { CANONICAL_SITE_URL } from '@/lib/constants';
 
 export const metadata: Metadata = {
   title: 'AI Content Intelligence Platform | SEO, AEO, GEO & LLM Optimization | EducationHom',
   description: 'Engineer high-converting content optimized for Google SEO, Answer Engines (AEO), Generative Engines (GEO), and LLM Chatbots. Written with deep expert authority.',
+  keywords: ['AI SEO', 'AEO', 'Answer Engine Optimization', 'GEO', 'Generative Engine Optimization', 'LLM optimization', 'AI content intelligence', 'EducationHom'],
+  publisher: 'EducationHom',
+  alternates: {
+    canonical: `${CANONICAL_SITE_URL}/services/ai-seo`,
+  },
 };
 
 const PILLARS = [

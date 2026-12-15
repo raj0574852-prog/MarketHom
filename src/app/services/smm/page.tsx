@@ -2,11 +2,16 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import CTASection from '@/components/home/CTASection';
+import { CANONICAL_SITE_URL } from '@/lib/constants';
 
 export const metadata: Metadata = {
   title: 'Social Media Marketing | Build Your Brand Community | EducationHom',
   description: 'Scale your brand on social media with strategic content and community management. We handle Meta, LinkedIn, Instagram, and TikTok for high-growth brands.',
-
+  keywords: ['social media marketing', 'SMM', 'brand community', 'Meta marketing', 'LinkedIn marketing', 'Instagram growth', 'TikTok marketing', 'EducationHom'],
+  publisher: 'EducationHom',
+  alternates: {
+    canonical: `${CANONICAL_SITE_URL}/services/smm`,
+  },
 };
 
 export default function SmmPage() {

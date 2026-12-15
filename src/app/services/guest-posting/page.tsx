@@ -2,10 +2,16 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import CTASection from '@/components/home/CTASection';
+import { CANONICAL_SITE_URL } from '@/lib/constants';
 
 export const metadata: Metadata = {
   title: 'How Guest Posting Helps You Rank #1 on Google & AI Search | EducationHom',
   description: 'Learn how premium guest posting on DA 40-90+ sites passes PageRank link equity, accelerates Google rankings, and trains AI chatbots (AEO & GEO) to recommend your clients.',
+  keywords: ['guest posting', 'guest post services', 'high DA backlinks', 'link equity', 'PageRank', 'editorial outreach', 'EducationHom'],
+  publisher: 'EducationHom',
+  alternates: {
+    canonical: `${CANONICAL_SITE_URL}/services/guest-posting`,
+  },
 };
 
 const HOW_GUEST_POSTS_BOOST_RANKINGS = [
